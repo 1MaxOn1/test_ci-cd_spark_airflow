@@ -11,6 +11,8 @@ jobs:
         steps:
             - name: Clone repo
               run: |
+                echo "Current workdir"
+                pwd
                 echo "Inside mount folder repos and start cloning"
                 if [ -n "$(ls -A "/home/runner/actions-runner/repos" 2>/dev/null)" ]; then
                     echo "Repo already downloaded"
