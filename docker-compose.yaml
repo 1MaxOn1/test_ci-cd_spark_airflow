@@ -213,7 +213,7 @@ services:
       postgres:
         condition: service_healthy
     volumes:
-      - shared:/dags/data_mall
+      - shared:/shared
     command: '/opt/spark/bin/spark-class org.apache.spark.deploy.master.Master'
 
   spark-worker:
@@ -227,7 +227,7 @@ services:
     volumes:
       - type: volume
         source: shared
-        target: /dags/data_mall
+        target: /shared
     command: '/opt/spark/bin/spark-class org.apache.spark.deploy.worker.Worker spark://spark-master:7077'
 
 volumes:
