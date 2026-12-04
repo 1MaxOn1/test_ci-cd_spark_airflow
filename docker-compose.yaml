@@ -65,6 +65,8 @@ services:
   airflow-apiserver:
     <<: *airflow-common
     command: api-server
+    group_add: 
+      - "1000"
     ports:
       - "8089:8080"
     healthcheck:
