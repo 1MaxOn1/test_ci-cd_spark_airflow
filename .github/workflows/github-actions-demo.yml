@@ -31,5 +31,5 @@ jobs:
         steps:
             - name: Build docker images
               run: |
-                docker compose -f /home/runner/actions-runner/repos/docker-compose.yaml up -d --force-recreate
+                docker compose -f /runner/actions-runner/repos/docker-compose.yaml up -d --force-recreate
         needs: clone-repo
