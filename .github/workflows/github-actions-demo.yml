@@ -22,10 +22,9 @@ jobs:
                 fi;
                     cd /runner/actions-runner/repos
                     git pull origin main
-                echo "Start copy folders files"
-                sudo cp -R /home/runner/actions-runner/repos/dags /home/runner/actions-runner/shared/
-                sudo cp -R /home/runner/actions-runner/repos/spark /home/runner/actions-runner/shared/
-                sudo cp -R /home/runner/actions-runner/repos/logs /home/runner/actions-runner/shared/
+                sudo cp -R /runner/actions-runner/repos/dags /runner/actions-runner/shared/
+                sudo cp -R /runner/actions-runner/repos/spark /runner/actions-runner/shared/
+                sudo cp -R /runner/actions-runner/repos/logs /runner/actions-runner/shared/
 
     deploy-services:
         runs-on: self-hosted-amd64
