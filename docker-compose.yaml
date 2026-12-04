@@ -233,5 +233,5 @@ services:
 volumes:
   shared:
     external: true
-    name: runner_mounts_shared
+    name: shared
   postgres_shared:
