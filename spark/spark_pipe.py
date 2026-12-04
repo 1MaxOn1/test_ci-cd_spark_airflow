@@ -13,7 +13,7 @@ spark = (
         .getOrCreate()
 )
 
-df = spark.read.csv('/opt/airflow/dags/data_mall/Mall_Customers.csv', header = True)
+df = spark.read.csv('/shared/dags/data_mallMall_Customers.csv', header = True)
 
 mean_age = df.select(sf.mean('Age').alias('av_age'))
 mean_anual_income = df.select(sf.mean('Annual Income (k$)').alias('av_income'))
